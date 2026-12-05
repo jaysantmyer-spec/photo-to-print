@@ -1,0 +1,8 @@
+# photo-to-print itself (mesh repair, preview, web app)
+numpy>=1.24
+scipy>=1.10
+scikit-image>=0.21
+pillow>=9.0
+gradio>=4.0
+rembg>=2.0
+onnxruntime>=1.16

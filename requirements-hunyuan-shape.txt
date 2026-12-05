@@ -1,0 +1,19 @@
+# Just what Hunyuan3D-2.1's *shape* model needs (no texture painting, no Blender,
+# no deepspeed), so it also installs on Windows. Versions follow Hunyuan3D-2.1's
+# own requirements.txt. Install PyTorch first (see the install scripts).
+transformers==4.46.0
+diffusers==0.30.0
+accelerate==1.1.1
+huggingface-hub==0.30.2
+safetensors==0.4.4
+einops==0.8.0
+omegaconf==2.3.0
+pyyaml==6.0.2
+trimesh==4.4.7
+pymeshlab>=2022.2
+opencv-python==4.10.0.84
+scikit-image
+timm
+torchdiffeq
+tqdm
+pydantic
